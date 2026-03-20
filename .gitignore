@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.env
+
+# Data files (Large datasets and archives)
+*.zip
+*.tar.gz
+*.rar
+
+# Q1 datasets
+dates-data/
+Rice_Image_Dataset/
+
+# Q2 datasets
+
+# Q3 datasets
+q3/helmet_dataset/
+q3/bike_brand_dataset/
+q3/bike_cc_dataset/
+q3/cc_dataset/
+q3/chrome_profile/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Allow .gitkeep files inside ignored directories
+!**/.gitkeep
